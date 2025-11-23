@@ -1,0 +1,365 @@
+
+
+:root{
+    --green-bg:#b9ff66;
+    --black-bg:#191a23;
+    --grey-bg: #f3f3f3;
+}
+
+/* ==============Hero============== */
+
+.hero{
+    margin-top: 140px;
+}
+
+.hero-content{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 50px;
+    border-radius: 15px;
+    background-color: var(--grey-bg);
+}
+
+.hero-media img{
+    width: 601px;
+    height: 515px;
+}
+
+.hero-heading{
+    font-size: 3.5em;
+    font-weight: 600;
+    line-height: 1.1;
+    margin-bottom: 25px;
+}
+
+.hero-desc{
+    width: 295px;
+    font-size: 0.9em;
+    font-weight: lighter;
+    line-height: 1.3em;
+}
+
+/* ======================Our impact================== */
+
+.our-impact{
+    margin-top: 140px;
+}
+
+.impact_head{
+    width: 315px;
+}
+
+.stats {
+  position: relative;
+  padding-top: 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 40px auto;
+  border-top: 2px solid var(--black-bg);
+}
+
+.stat_item {
+  text-align: center;
+  padding: 0 25px;
+  position: relative;
+}
+
+.stat_item:not(:last-child)::after{
+    content: "";
+    position: absolute;
+    width: 50px;
+    height: 30px;
+    top: -30px;
+    right: -25px;
+    border-right: 2px solid var(--black-bg);
+    border-radius: 0 15px 0 0;
+}
+
+.stat_item h2 {
+  font-size: 2em;
+  margin-bottom: 6px;
+  font-weight: 700;
+}
+
+.stat_item p {
+  font-size: 0.9em;
+  color: #555;
+}
+
+/* ==================Our Journey */
+
+.journey{
+    margin-top: 140px;
+}
+
+.journey_title{
+    margin-bottom: 150px;
+}
+
+.journey_head{
+    width: 480px;
+}
+
+.timeline {
+    width: 85%;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 80px;
+}
+
+.timeline-item {
+     position: relative;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 20px;
+}
+
+.timeline-item .year {
+    font-size: 42px;
+    font-weight: 700;
+}
+
+.timeline-item.left {
+    flex-direction: row-reverse;
+}
+
+.timeline-item.right {
+    flex-direction: row;
+}
+
+
+.content {
+    display: flex;
+    justify-content: space-around;
+    gap: 10px;
+    background: #0F1117;
+    color: white;
+    width: 460px;
+    padding: 35px;
+    border-radius: 24px;
+}
+
+
+
+.content h3 {
+    margin: 0 0 12px;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.content p {
+    margin: 0;
+    line-height: 1.5;
+    font-size: 15px;
+    opacity: 0.9;
+}
+
+.icon {
+    color: var(--green-bg);
+    font-size: 2.2em;
+}
+
+.curve-2019{
+    position: absolute;
+    width: 70px;
+    height: 124.7px;
+    left: 49px;
+    top: 60px;
+    border-bottom-left-radius: 15px;
+    border-left: 1px solid var(--green-bg);
+    border-bottom: 1px solid var(--green-bg);
+}
+
+.curve-2021{
+    position: absolute;
+    width: 465px;
+    height: 233px;
+    left: 119px;
+    border-bottom-right-radius: 20px;
+    border-top-right-radius: 20px;
+    border-right: 1px solid var(--green-bg);
+    border-bottom: 1px solid var(--green-bg);
+    border-top: 1px solid var(--green-bg);
+}
+
+.curve-2023{
+    position: absolute;
+    width: 75px;
+    height: 222px;
+    left: 50px;   
+    border-bottom-left-radius: 15px;
+    border-top-left-radius: 15px;
+    border-left: 1px solid var(--green-bg);  
+    border-top: 1px solid var(--green-bg);  
+    border-bottom: 1px solid var(--green-bg);
+}
+
+.curve-2024{
+    position: absolute;
+    width: 509px;
+    height: 85px;
+    left: 75px;
+    top: -44px;
+    border-top-right-radius: 15px;
+    border-top: 1px solid var(--green-bg);
+    border-right: 1px solid var(--green-bg);
+}
+
+/* ==================Core values============= */
+.core-value{
+    margin-top: 140px;
+}
+
+.values-list{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 40px; 
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.value-descriptions{
+    width: 150px;
+    margin-left: 20px;
+}
+
+.values-item{
+    padding: 20px;
+    border: 1px solid var(--black-bg);
+    box-shadow: 0 5px 0 rgba(0, 0, 0, 0.8);
+    border-radius: 15px;
+    transition: transform 0.3s ease;
+    transform-origin: center;
+    cursor: pointer;
+}
+
+.values-item:hover {
+    transform: translateY(-6px) scale(1.03);
+    border-color: #b9ff66;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.12);
+    background: #ffffff;
+}
+
+.values-item img {
+    transition: transform 0.3s ease;
+}
+
+.values-item:hover img {
+    transform: scale(1.1);
+}
+
+.values-item:nth-child(2),.values-item:nth-child(3) {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.values-item:nth-child(1),.values-item:nth-child(4) {
+    align-content: center;
+}
+
+.values-item:nth-child(1) .value-desc
+,.values-item:nth-child(4) .value-desc {
+    width: 400px;
+}
+
+.values-item img{
+    width: 250px;
+    height: 250px;
+}
+
+.value-title{
+    font-size: 1.5em;
+    font-weight: 600;
+    border-bottom: 1px solid;
+    padding-bottom: 40px;
+}
+
+.value-desc{
+    padding-top: 35px;
+    font-size: 0.9em;
+    line-height: 1.2;
+}
+
+/* ================Proposal=============== */
+
+.proposal .container{
+    margin-top: 140px;
+    position: relative;
+    border-radius: 15px;
+    background-color: var(--black-bg);
+}
+
+.proposal_description {
+    height: 375px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 100px;
+    background: var(--black-bg);
+    border-radius: 15px;
+}
+.proposal_media{
+    transform: translate(10px, -30px);
+}
+
+.proposal_content{
+    color: #fff;
+}
+
+.proposal_desc{
+    width: 400px;
+    line-height: 1.1;
+    font-size: 2.2em;
+    margin-bottom: 30px;
+}
+
+.proposal_quote{
+    font-size: 0.9em;
+    color: #afafaf;
+}
+
+/* ==============Join Team=========== */
+
+.join-team{
+    margin-top: 125px;
+}
+
+.join-team_description{
+    height: 345px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 185px;
+    border: 1px solid var(--black-bg);
+    border-radius: 15px;
+    background: var(--green-bg);
+    box-shadow: 0 5px 0 rgba(0, 0, 0, 0.8);
+}
+
+.join-team_content{
+    display: flex;
+    flex-direction: column;
+    gap: 26px;
+}
+
+.join-team_title{
+    font-size: 1.5em;
+    font-weight: 700;
+}
+
+.join-team_desc{
+    width: 345px;
+    line-height: 1.2;
+}
+
+.join-team_media{
+    width: 350px;
+    height: 350px;
+}

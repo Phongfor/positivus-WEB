@@ -1,0 +1,377 @@
+:root{
+    --green-bg:#b9ff66;
+    --black-bg:#191a23;
+    --grey-bg: #f3f3f3;
+}
+
+/* ================Hero========== */
+
+.hero{
+    margin-top: 140px;
+}
+
+.hero-content{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 50px;
+    border-radius: 15px;
+    background-color: var(--grey-bg);
+}
+
+.hero-media img{
+    width: 601px;
+    height: 515px;
+}
+
+.hero-heading{
+    width: 380px;
+    font-size: 3.5em;
+    font-weight: 600;
+    line-height: 1.1;
+    margin-bottom: 25px;
+}
+
+.hero-desc{
+    width: 295px;
+    font-size: 0.9em;
+    font-weight: lighter;
+    line-height: 1.3em;
+}
+
+/* Back arrow */
+.back-arrows{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 50px;
+    height: 50px;
+    border: 3px solid var(--green-bg);
+    margin: 55px 150px 0;
+    border-radius: 50%;
+    background: var(--green-bg);
+}
+
+/* =================Feature============= */
+
+.feature{
+    margin-top: 50px;
+}
+
+.feature-box{  
+    padding: 50px 70px;
+    border-radius: 15px;
+    align-items: self-start;
+    background: var(--black-bg);
+}
+
+.feature-tag {
+    max-width: 200px;
+    padding: 6px 12px;
+    display: inline-block;
+    width: fit-content;
+    background-color: var(--green-bg);
+    color: #000;  
+    border-radius: 6px;
+    font-weight: 600;
+    line-height: 1.1;
+}
+
+.icon {
+    color: var(--green-bg);
+    font-size: 3.2em;
+    transform: rotate(45deg);
+}
+
+.feature-desc{
+    max-width: 530px;
+    margin-bottom: 30px;
+    color: #fff;
+}
+
+.feature-btn{
+    width: 100%;
+    font-weight: 600;
+    background-color: #fff;
+    color: var(--black-bg);
+}
+
+/* ===================SEO process============== */
+
+.process-subtitle{
+    max-width: 350px;
+}
+
+.process-list {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.process-item {
+    display: flex;
+    align-items: flex-start;
+    background: var(--grey-bg);
+    padding: 25px 30px;
+    border-radius: 30px;
+    gap: 20px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+    cursor: pointer;
+}
+
+/*ICON */
+.process-icon {
+    width: 90px;
+    height: 90px;
+    background: #000;
+    clip-path: polygon(
+        50% 0%,   
+        65% 35%,
+        100% 50%, 
+        65% 65%,
+        50% 100%, 
+        35% 65%,
+        0% 50%,   
+        35% 35%
+    );
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transform: rotate(45deg)
+}
+
+.process-icon span {
+    font-size: 28px;
+    font-weight: 700;
+    color: #c8ff4d;
+}
+
+
+/* CONTENT */
+.process-content h3 {
+    margin: 0 0 6px;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.process-content p {
+    margin: 0;
+    color: #555;
+    line-height: 1.5;
+    max-width: 700px;
+}
+
+/* ================Uses Cases============ */
+.use-cases{
+    margin-top: 140px;
+}
+
+/*Card Container */
+.case-studies-container {
+    display: flex;
+    gap: 30px;
+    padding: 40px;
+    background-color: var(--black-bg);
+    border-radius: 20px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5); 
+}
+
+.case-study-card {
+    flex: 1; 
+    padding-right: 30px; 
+    color: #fff;
+    border-right: 1px solid; 
+}
+
+/* Remove the border from the last card */
+.case-study-card:last-child {
+    border-right: none;
+    padding-right: 0;
+}
+
+.card-title {
+    margin-top: 0;
+    margin-bottom: 15px;
+    font-size: 1.3em;
+    font-weight: bold;
+    line-height: 1.2;
+}
+
+.card-description {
+    margin-bottom: 25px;
+    font-size: 0.8em;
+    line-height: 1.6;
+    color: var(--grey-bg);
+}
+
+.learn-more-link {
+    display: inline-flex;
+    align-items: center;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 0.9em;
+    color: var(--green-bg);
+    opacity: 0.8;
+}
+
+.learn-more-link img {
+    width: 25px;
+    height: 25px;
+    margin-left: 8px;
+    transition: margin-left 0.3s ease;
+}
+
+.learn-more-link:hover img {
+    margin-left: 12px;
+}
+
+/* ===============Another services========== */
+
+.services {
+    margin-top: 80px;
+}
+
+.services-subtitle{
+    width: 400px;
+}
+
+.services-list {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap; 
+    gap: 40px; 
+}
+
+.service_item {
+  width: 500px;
+  height: 310px;
+  background-color: #f9f9f9; 
+  border-radius: 12px;
+  box-shadow: 0 5px 0 rgba(0, 0, 0, 0.8);
+  transition: all 0.3s ease; 
+  cursor: pointer; 
+}
+
+
+.service_item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 15px rgba(0, 0, 0, 0.3); 
+}
+
+.service_item{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.services_content{
+    display: flex;
+    flex-direction: column;
+    gap: 185px;
+}
+
+.service_title{
+    font-size: larger;
+    font-weight: 500;
+    border-radius: 10px;
+    padding: 5px;
+}
+
+.title_allplants{
+    width: 50px;
+    background-color: var(--green-bg);
+    
+}
+
+.title_pay-per-click{
+    width: 115px;
+    background-color: #ffff;
+}
+
+.title_socialmedia{
+    width: 115px;
+    background-color: #ffff;
+}
+
+.title_email{
+    width: 95px;
+    background-color: var(--green-bg);
+}
+
+.title_content{
+    width: 80px;
+    background-color: #ffff;
+}
+
+.title_analytics{
+    width: 125px;
+    background-color: var(--green-bg);
+}
+
+.services_action{
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    align-items: center;
+}
+
+.services_direction{
+    padding: 5px;
+    border-radius: 50%;
+}
+
+/* ============CTA section=================== */
+.cta-section{
+    margin-top: 140px;
+}
+
+
+.cta-detail {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 30px 40px;
+    gap: 30px;
+    border: 1px solid;
+    border-radius: 15px;
+    box-shadow: 0 5px 0 rgba(0, 0, 0, 0.8);
+}
+
+.cta-content {
+    flex: 1; 
+    max-width: 60%;
+}
+
+.cta-title {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: #191c20;
+    margin-top: 0;
+    margin-bottom: 25px;
+}
+
+.cta-divider {
+    border: none;
+    border-top: 1px solid #e0e0e0;
+    width: 80%; 
+    margin: 15px 0 20px 0;
+    text-align: left;
+}
+
+.cta-description{
+    width: 410px;
+    line-height: 1.2;
+    font-size: 0.9em;
+    margin-bottom: 20px;
+}
+
+.cta-sub-text{
+    margin-bottom: 20px;
+    font-weight: 600;
+    font-size: 0.9em;
+}
+
+.cta-illustration{
+    width: 40%;
+}

@@ -1,0 +1,245 @@
+
+:root{
+    --green-bg:#b9ff66;
+    --black-bg:#191a23;
+    --grey-bg: #f3f3f3;
+}
+
+
+.pricing {
+    width: 100%;
+    max-width: 1200px;
+    margin: auto;
+    padding: 80px 20px;
+}
+
+.pricing-header {
+    text-align: left;
+    margin-bottom: 40px;
+}
+
+.pricing-header h2 {
+    font-size: 48px;
+    font-weight: 700;
+}
+
+.pricing-header p {
+    max-width: 400px;
+    font-size: 1.1em;
+    margin-top: 20px;
+    color: #555;
+}
+
+.pricing-grid {
+    display: flex;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.pricing-card {
+    width: 33%;
+    background: white;
+    border: 1px solid #dcdcdc;
+    border-radius: 16px;
+    padding: 30px;
+    position: relative;
+}
+
+.pricing-card.popular {
+    background: #0c0c0d;
+    color: white;
+    border: none;
+}
+
+.tag {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    background: #c9ff58;
+    color: #000;
+    padding: 5px 12px;
+    font-size: 13px;
+    border-radius: 20px;
+}
+
+.pricing-card h3 {
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.price {
+    font-size: 50px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.price span {
+    font-size: 18px;
+    color: #555;
+}
+
+.pricing-card.popular .price span {
+    color: #ccc;
+}
+
+.btn-primary {
+    width: 100%;
+    background: #0c0c0d;
+    color: white;
+}
+
+.btn-green {
+    width: 100%;
+    padding: 14px;
+    background: #c9ff58;
+    color: #000;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: 600;
+    border: none;
+}
+
+.btn-outline,
+.btn-outline-light {
+    width: 100%;
+    margin-top: 20px;
+    background: transparent;
+    color: #000;
+}
+
+.btn-outline-light {
+    border-color: white;
+    color: white !important;
+}
+
+.pricing-features {
+    margin-top: 25px;
+    padding: 25px 0;
+    list-style: none;
+    border-top: 2px solid;
+}
+
+.pricing-features li {
+    max-width: 200px;
+    margin-bottom: 12px;
+    padding-left: 25px;
+    position: relative;
+    font-size: 0.9em;
+    line-height: 1.2;
+}
+
+.pricing-features li::before {
+    content: "";
+    position: absolute;
+    display: inline-block;
+    width: 10px;
+    height: 5px;
+    transform: rotate(-45deg);
+    top: 4px;
+    left: 4px;
+    border-left: 3px solid;
+    border-bottom: 3px solid;
+    color: #000;
+    z-index: 2;
+}
+
+.pricing-features li::after {
+    content: "";
+    position: absolute;
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    background-color: #b9ff66;
+    top: 0;
+    left: 0;
+    border-radius: 50%;
+}
+
+/* ================Ask question============== */
+
+.question_item{
+    height: 160px;
+    margin-bottom: 30px;
+    align-content: center;
+    border-radius: 15px;
+    background: var(--grey-bg);
+    transition: all 0.4s ease;
+}
+
+.question_action{
+    padding: 0 30px 0 30px;
+}
+
+.question_header{
+    display: flex;
+    align-items: center;
+}
+
+.question_heading{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+.question_subheading{
+    font-size: 1.4em;
+    font-weight: 500;
+    margin-left: 25px;
+    white-space: nowrap;
+}
+
+.plus-icon-question {
+  width: 40px;
+  height: 40px;
+  border: 2px solid #333;
+  border-radius: 50%;
+  position: relative;
+  cursor: pointer;
+}
+
+.plus-icon-question::before,
+.plus-icon-question::after {
+  content: "";
+  position: absolute;
+  background-color: #333;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.plus-icon-question::before {
+  width: 2px;
+  height: 16px;
+}
+
+.plus-icon-question::after {
+  width: 16px;
+  height: 2px;
+}
+
+.plus-icon-question.active::before {
+  transform: translate(-50%, -50%) rotate(90deg);
+}
+
+.question_desc{
+  max-height: 0;
+  overflow: hidden;
+  opacity: 0;
+  transition: all 0.4s ease;
+  font-size: 0.9em;
+  width: 999px;
+  margin: 15px auto 0;
+  padding: 30px 60px 0 60px;
+}
+
+.question_item.active{
+    height: 280px;
+    background: var(--green-bg);
+}
+
+.question_desc.open {
+  max-height: 280px;
+  border-top: black 2px solid;
+  opacity: 1;
+}

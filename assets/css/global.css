@@ -1,0 +1,244 @@
+*{
+    box-sizing: border-box;
+}
+
+html{
+    font-size: 62.5%;
+}
+
+body{
+    font-size: 1.6rem;
+    font-family: "Space Grotesk", sans-serif;
+}
+
+:root{
+    --green-bg:#b9ff66;
+    --black-bg:#191a23;
+    --grey-bg: #f3f3f3;
+}
+
+a{
+    text-decoration: none;
+    color: var(--black-bg);
+}
+
+.container{
+    width: 1170px;
+    margin: 0 auto;
+}
+
+.btn{
+    width: 200px;
+    height: 50px;
+    background-color: var(--black-bg);
+    color: #ffff;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.title{
+    padding: 5px;
+    font-size: 1.7em;
+    font-weight: 700;
+    background-color: var(--green-bg);
+    border-radius: 5px;
+}
+
+.intro{
+    margin-bottom: 80px;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.heading{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: lighter;
+    font-size: 0.9em;
+}
+
+/* ==================Header==================== */
+.header{
+    margin-top: 30px;
+}
+.header-top{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+/* Navbar */
+.navbar{
+    display: flex;
+     gap: 40px;
+}
+
+.navbar_list{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 40px;
+}
+
+.navba_link {
+    display: inline-block;
+    padding: 4px 0;
+    position: relative;
+}
+
+.nav_item{
+    position: relative;
+    padding: 5px;
+}
+
+.navba_link::before{
+    position: absolute;
+    content: "";
+    display: inline-block;
+    width: 100%;
+    height: 2px;
+    background-color: #191a23;
+    bottom: -5px;
+    border-radius: 99px;
+    transform: scaleX(0);
+    transform-origin: right;
+    transition: transform 0.3s ease;
+}
+
+.navba_link:hover::before {
+    transform: scaleX(1);
+    transform-origin: left;
+}
+
+
+/* Action */
+.header-action_signup{
+    background-color: #ffff;
+    color: var(--black-bg);
+}
+
+.header-action_signup:hover{
+    background-color: var(--black-bg);
+    color: #ffff;
+}
+
+.nav_item.active{
+    border-radius: 10px;
+    background-color: var(--green-bg);
+}
+
+/* =================Footer============= */
+
+.footer .container{
+    padding: 55px 60px;
+    margin-top: 140px;
+    background: var(--black-bg);
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+}
+
+.footer_nav{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 20px;
+}
+
+.footer_link{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+ion-icon{
+    font-size: 1.3em;
+    color: #ffff;
+}
+
+.footer_nav li a{
+    color: #ffff;
+    text-decoration: underline;
+} 
+
+.footer_action{
+    width: 55%;
+    height: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 20px;
+    background: #292A32;
+    border-radius: 15px;
+}
+
+.footer_social{
+    display: flex;
+    gap: 10px;
+}
+
+.footer_content{
+    height: 184px;
+    margin-top: 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 50px;
+    border-bottom: 1px solid #fff;
+}
+
+.footer_contact p {
+  margin: 0;              
+  margin-bottom: 5px;    
+  color: #ffff;
+  font-size: 0.7em;
+  font-weight: lighter;
+}
+
+.footer_contact p:first-child{
+    width: 125px;
+    color: var(--black-bg);
+    background: var(--green-bg);
+    border-radius: 3px;
+    font-weight: 800;
+    font-size: 1.3em;
+}
+
+.footer_contact p:last-child {
+  margin-bottom: 0;      
+}
+
+.footer-email {
+  background-color: #000;  
+  color: #fff;              
+  border: 1px solid #ccc;  
+  padding: 10px;
+  border-radius: 4px;
+}
+
+.footer-email::placeholder {
+  color: #fff;             
+  opacity: 0.7;            
+}
+
+.btn-footer{
+    font-weight: 500;
+    color: var(--black-bg);
+    background-color: var(--green-bg);
+}
+
+.coppy-right{
+    margin-top: 30px;
+}
+
+.coppy-right span,
+.coppy-right a {
+    font-size: 0.8em;
+    font-weight: 100;
+    color: #fff;
+}
+
+.coppy-right a{
+    margin-left: 15px;
+    text-decoration: underline;
+}
